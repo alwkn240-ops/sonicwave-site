@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<meta name="robots" content="noindex, nofollow">
+<title>SonicWave — Вход в админку</title>
+<link rel="stylesheet" href="/assets/theme.css?v=6">
+</head>
+<body class="login-page">
+<canvas id="topography" class="topography" aria-hidden="true"></canvas>
+<main class="login-shell">
+  <section class="login-card shimmer-panel" aria-labelledby="loginTitle">
+    <div class="brand-block">
+      <h1 id="loginTitle" class="logo">Sonic<span>Wave</span></h1>
+      <p class="tagline">Вход в админку</p>
+    </div>
+    <div class="rule"></div>
+    <form id="loginForm" class="login-form" autocomplete="off" novalidate>
+      <label class="field-label" for="code-0">Введите код, который написан ниже</label>
+      <div id="codeInputs" class="code-inputs">
+        <input id="code-0" class="code-input" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="1" aria-label="Цифра 1">
+        <input id="code-1" class="code-input" type="text" inputmode="numeric" maxlength="1" aria-label="Цифра 2">
+        <input id="code-2" class="code-input" type="text" inputmode="numeric" maxlength="1" aria-label="Цифра 3">
+        <input id="code-3" class="code-input" type="text" inputmode="numeric" maxlength="1" aria-label="Цифра 4">
+        <input id="code-4" class="code-input" type="text" inputmode="numeric" maxlength="1" aria-label="Цифра 5">
+      </div>
+      <button id="submitBtn" class="submit madium-action" type="submit">
+        <span id="submitLabel">Войти</span>
+        <span class="spinner" aria-hidden="true"></span>
+      </button>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <p class="micro">Код действует 10 минут.</p>
+    </form>
+    <div id="success" class="success" hidden>
+      <div id="successCode" class="success-code"></div>
+      <p id="successText">Успешно</p>
+    </div>
+  </section>
+  <footer class="footer">Sonicwave @ все права защищены</footer>
+</main>
+<script src="/assets/topography.js?v=6"></script>
+<script src="/assets/login.js?v=6"></script>
+</body>
+</html>
